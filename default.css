@@ -1,0 +1,18 @@
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #ffffff;
+  --secondary: #00fad9;
+  --tertiary: #fd2600; /*#3a96dd;*/
+  --page: #ffffff;
+  --onprimary: #664300;
+  --onsecondary: #664300;
+  --ontertiary: #ffffff;
+  --onpage: #000000;
+  --detail: #4d02da;
+  --detail2: #ff9900;
+
+  --body-font: 1.1rem Verdana, sans-serif;
+  --header-font: lighter 3rem static, cursive;
+  --title-font: lighter 2rem static, cursive;
+}
